@@ -35,3 +35,19 @@
 | **State setter**           | `set` + PascalCase                 | `setUser`, `setIsLoading`                    |
 | **CSS/SCSS Module**        | `kebab-case.module.css/scss`       | `user-card.module.scss`, `login-form.module.css` |
 | **Test file**              | `*.test.js/ts` hoặc `*.spec.js/ts` | `UserCard.test.tsx`, `login-form.spec.jsx`   |
+
+## 📘 Quy ước đặt tên biến
+
+Biến objectlà **camelCase**,
+Biến property là **snake_case**
+
+VD: 
+
+`const objUser = {`
+ `first_val: 10,`
+ `second_val: 'Hello',`
+ `third_val: {`
+  `third_first: 1,`
+  `third_second: 'Hi'`
+ `}`
+`}`
